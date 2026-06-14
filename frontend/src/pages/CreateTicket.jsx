@@ -88,7 +88,7 @@ export default function CreateTicket() {
             <input
               id="subject"
               name="subject"
-              placeholder="Unable to connect to database cluster"
+              placeholder="Issue with product XYZ"
               value={form.subject}
               onChange={handleChange}
               className="w-full border border-slate-200 bg-slate-50/50 rounded-xl px-4 py-2.5 text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-600/20 focus:border-indigo-600 focus:bg-white transition-all text-sm"
